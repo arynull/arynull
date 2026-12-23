@@ -20,6 +20,7 @@ ships, and capping what agents can spend.
 | [brushpass](https://github.com/arynull/brushpass) | Ephemeral, scoped credentials with leak detection and rotation |
 | [fresheyes](https://github.com/arynull/fresheyes) | Security scanner tuned to the mistakes LLMs make |
 | [spendfence](https://github.com/arynull/spendfence) | Per-session and per-project dollar caps for agent spend |
+| [skillden](https://github.com/arynull/skillden) | Package manager for agent skills — discover, vet, and install into any coding agent |
 | [Instareel](https://github.com/arynull/Instareel) | Instagram Reels automation with FFmpeg and scheduled posting |
 
 ### Stack
